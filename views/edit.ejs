@@ -1,0 +1,18 @@
+<html>
+<head>
+    <link rel ="stylesheet" href ="/main.css"/>
+</head>
+<body>
+    <h1>Edit Post</h1>
+    <form action="/update/<%= post.id %>" method="POST">
+        <label>Title:</label>
+        <input type="text" name="name" value="<%= post.name %>" required>
+        
+        <label>Content:</label>
+        <textarea name="content" rows="10" required><%= post.content %></textarea>
+        
+        <button type="submit">Update Post</button>
+        <a href="/newpost">Cancel</a>
+    </form>
+</body>
+</html>
